@@ -33,8 +33,8 @@
 <h3>🌐 Connect With Me</h3>
   
 <p align="left">
-  <a href="https://github.com/mohansampath098-ai">
-    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://mohanakannan098.github.io/My-Portfolio-/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
 
   <a href="https://www.linkedin.com/in/mohanakannan098">
