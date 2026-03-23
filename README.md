@@ -2,39 +2,47 @@
 
 <h1 align="left">
   <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" />
-  Hi, I'm <strong>Mohan Sampath</strong>
+  Hey 👋 I'm <strong>Mohan Sampath</strong>
 </h1>
 
-<h3>EEE Student | AI Developer • Python • Web Dev</h3>
+<h3>⚡ EEE Student | 🤖 AI Developer | 💻 Full Stack Builder | 🚀 Future Founder</h3>
 
 <div align="left">
   <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
 
   <p>
-    I'm an Electrical and Electronics Engineering student passionate about AI, software development, and building smart solutions.  
-    I love creating innovative projects that combine hardware + software to solve real-world problems.
+    I'm an <strong>Electrical & Electronics Engineering student</strong> passionate about building 
+    <strong>AI-powered solutions</strong> and <strong>smart systems</strong> that solve real-world problems.
+  </p>
+
+  <p>
+    ⚡ I combine <strong>Hardware + Software</strong> to build unique projects<br/>
+    🚀 Currently focused on <strong>AI, Web Development & Innovation</strong><br/>
+    🎯 Goal: Crack a high-paying tech role & build my own startup
   </p>
 
   <p>
     <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
-    <a href="mailto:mohansampath098@gmail.com"><img src="https://img.shields.io/badge/📧_mohansampath098@gmail.com-1e1e2e?style=for-the-badge" /></a>
-    <img src="https://img.shields.io/badge/🤝_Open_to_Collab_(AI_&_Projects)-1e1e2e?style=for-the-badge" />
+    <a href="mailto:mohansampath098@gmail.com">
+      <img src="https://img.shields.io/badge/📧_mohansampath098@gmail.com-1e1e2e?style=for-the-badge" />
+    </a>
+    <img src="https://img.shields.io/badge/🤝_Open_to_Collab-1e1e2e?style=for-the-badge" />
     <img src="https://img.shields.io/badge/🚀_Future_Entrepreneur-1e1e2e?style=for-the-badge" />
   </p>
 
-<h3>🌐 Socials</h3>
+<h3>🌐 Connect With Me</h3>
   
 <p align="left">
   <a href="https://github.com/mohansampath098-ai">
-    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
-  <a href="https://www.instagram.com/mohansampath098-ai">
-    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logoColor=white" />
+  <a href="https://www.linkedin.com/in/mohanakannan098">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
-  <a href="#">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" />
+  <a href="https://www.instagram.com/mohhhhhh.___">
+    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
 
@@ -42,6 +50,16 @@
 </div>
 
 <br clear="all" />
+
+---
+
+## 🧠 About Me
+
+- 🎓 EEE Student passionate about **AI + Software + Hardware**
+- 🤖 Building **AI Projects & Smart Systems**
+- 💡 Love solving real-world problems with tech
+- 🚀 Dreaming of launching my own startup
+- 🎯 Targeting top tech placements (15+ LPA)
 
 ---
 
@@ -90,9 +108,16 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=mohansampath098-ai&theme=dark&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=mohansampath098-ai&theme=dark&hide_border=true" alt="GitHub Streak"/>
 </div>
+
+---
+
+## 🚀 Featured Projects
+
+- 🤖 AI Career Navigator  
+- 🎮 Animal Jump Game  
+- 🌐 Portfolio Websites  
 
 ---
 
